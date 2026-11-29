@@ -3,7 +3,7 @@
 A two-player Tic Tac Toe game for the console.
 
 ## How to compile
-gcc "tic tac toe.cpp" -o tictactoe
+gcc tictactoe.c -o tictactoe
 
 ## How to run
 ./tictactoe     (Windows: tictactoe.exe)
